@@ -1,0 +1,9 @@
+project: savantenvs/vroom
+target: fuzz_check
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_check/testsuite
+cmds:
+  - cmd: /mayhem/bin/fuzz_check
+    libfuzzer: true
+    timeout: 10
